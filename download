@@ -1,0 +1,6 @@
+build/
+.vscode/
+.idea/
+*.geode
+CMakeUserPresets.json
+.DS_Store

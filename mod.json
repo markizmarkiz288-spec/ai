@@ -1,0 +1,35 @@
+{
+	"geode": "4.0.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "yourname.ai-level-generator",
+	"name": "AI Level Generator",
+	"version": "v1.0.0",
+	"developer": "yourname",
+	"description": "Generates Geometry Dash level layouts from a text prompt using Claude.",
+	"settings": {
+		"api-key": {
+			"type": "string",
+			"name": "Anthropic API key",
+			"description": "Your key from console.anthropic.com. Stored locally in the mod settings.",
+			"default": ""
+		},
+		"model": {
+			"type": "string",
+			"name": "Model",
+			"description": "Model used to generate levels.",
+			"default": "claude-sonnet-5-5"
+		},
+		"max-length": {
+			"type": "int",
+			"name": "Max level length (blocks)",
+			"default": 300,
+			"min": 50,
+			"max": 1000
+		}
+	}
+}
